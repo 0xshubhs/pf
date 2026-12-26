@@ -30,7 +30,7 @@ const PAST_ROLES: {
        Identified and documented security edge cases including reentrancy, integer overflow, access control bypasses, and frontrunning vectors.
        Worked on hardening contract logic through rigorous testing and security-focused code reviews.`,
     startDate: 'Feb 2025',
-    endDate: 'Now',
+    endDate: 'April 2025',
     link: '',
   },
   {
