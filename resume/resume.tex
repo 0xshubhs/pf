@@ -1,4 +1,4 @@
-% Shubham Tiwari — resume
+% Shubham Tiwari: resume
 % Compile: docker run --rm -v "$PWD":/work -w /work texlive/texlive:latest-small pdflatex resume.tex
 % Output goes to public/resume.pdf via: cp resume.pdf ../public/resume.pdf
 \documentclass[letterpaper,10pt]{article}
@@ -41,8 +41,8 @@
 % --- summary -----------------------------------------------------------
 \sectionrule{Summary}
 Blockchain engineer building real-world-asset platforms end to end: Solidity contracts, custom Reth PoA chains, and
-the Go/TypeScript services around them. Lead engineer on three production RWA products at Qoneqt. 178 merged PRs
-on GitHub, 31 across six DefiLlama repos. Six paid hackathon wins across FHE, ZK and payments.
+the Go/TypeScript services and on-chain indexers around them. Lead engineer on three production RWA products at
+Qoneqt. 338 merged PRs on GitHub, 187 across seven DefiLlama repos. Six paid hackathon wins across FHE, ZK and payments.
 
 % --- experience --------------------------------------------------------
 \sectionrule{Experience}
@@ -51,13 +51,12 @@ on GitHub, 31 across six DefiLlama repos. Six paid hackathon wins across FHE, ZK
 \subentry{Blockchain Engineer}{April 2025 to Present}
 \begin{bullets}
   \item Lead engineer on the company's three RWA products: \textbf{Maha Fraxn} (fractional RWA exchange),
-        \textbf{mahaDELTA} and \textbf{Propexty} (tokenized land registries). 1,400+ commits and over 98\% of
-        each codebase across Solidity, Go, TypeScript and React.
+        \textbf{mahaDELTA} and \textbf{Propexty} (tokenized land registries). 2,800+ commits and 94\%+ of each
+        repository's commit history across Solidity, Go, TypeScript and React.
   \item Built land tokenization on \textbf{ERC-3643}: settlement through a permissioned on-chain registry via an
         outbox engine, EIP-712 signed Planning Authority approvals, and district-scoped land releases and redemptions.
-  \item Each platform runs on its own \textbf{custom Reth PoA chain} with embedded Blockscout explorer, faucet and
-        contract verification; six turborepos per product (trading, super admin, Planning Authority, explorer, faucet,
-        verify) on shared Postgres and Redis.
+  \item Each platform runs on its own \textbf{custom Reth PoA chain} with explorer, faucet and contract verification.
+        Wrote the mahaDELTA explorer's reorg-safe \textbf{Go/PostgreSQL indexer}, which never skips or double counts a block.
   \item Shipped the admin and authority consoles: cross-district release views, KYC review, trade monitoring with
         exports, fee statistics, and on-chain audit trails keyed by bytes32 listing IDs.
   \item Also on Maha Fraxn: i18n across all 22 Indian scheduled languages, Subgraph plus fallback Node.js indexer
@@ -77,10 +76,10 @@ on GitHub, 31 across six DefiLlama repos. Six paid hackathon wins across FHE, ZK
 \begin{bullets}
   \item \textbf{Blockchain \& EVM:} Solidity, Foundry, Hardhat, Viem, Wagmi, Ethers.js, ERC-3643, Reth, Avalanche Subnets, EVM internals
   \item \textbf{Privacy:} FHE (Zama FHEVM, Fhenix CoFHE, Inco Lightning), ZK (Aleo/Leo), sealed-bid auctions, confidential payments
-  \item \textbf{Languages \& Infra:} Rust, Go, TypeScript, Node.js, Next.js, AWS, Docker, Kubernetes, Cloudflare Workers
-  \item \textbf{Open Source:} 178 merged PRs, 31 across six DefiLlama repos: rebuilt dead adapters from on-chain
-        data (SmarDex, Kava Swap), fixed Hyperliquid perp fee double-counting and mispriced Uniswap v4 volume on
-        Robinhood Chain. Also merged in foundry-rs/book, Starknet Quest (Rust API perf), witnet/elliptic-curve-solidity.
+  \item \textbf{Languages \& Infra:} Rust, Go, TypeScript, Python, SQL, Node.js, Next.js, PostgreSQL, Redis, Kafka, AWS, Docker, Kubernetes
+  \item \textbf{Open Source:} 187 merged PRs across seven DefiLlama repos correcting published data against the chain:
+        Hyperliquid perp fees counted twice (\$5.1M per 30 days), Mainstreet TVL overstated by \$51M, an SDK log cache
+        that dropped data. Also merged in foundry-rs/book, Starknet Quest and witnet/elliptic-curve-solidity.
 \end{bullets}
 
 % --- projects ----------------------------------------------------------
@@ -106,7 +105,7 @@ on GitHub, 31 across six DefiLlama repos. Six paid hackathon wins across FHE, ZK
 \entry{Custom-reth-chain, \href{https://github.com/0xshubhs/custom-reth-chain}{Github}}{Rust, Solidity, Docker}
 \begin{bullets}
   \item Full PoA blockchain on Reth, EVM-compatible through Prague: consensus validation, signer-key block production,
-        on-chain governance; 194 passing tests. Now the base of the chains running in production at Qoneqt.
+        on-chain governance; 565 Rust and Go tests. Now the base of the chains running in production at Qoneqt.
 \end{bullets}
 
 \textbf{Other wins:} {\small FomoWallet (EthIndia 2024, 350 USDC, Graph Top 10, Excellence in Privacy), AutoFund AI \&
