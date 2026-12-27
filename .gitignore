@@ -42,11 +42,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 pnpm-workspace.yaml
-resume/*.aux
-resume/*.log
-resume/*.out
-resume/*.gf
-resume/missfont.log
 # added by `vercel link` — keeps .env.local (OIDC token) out of git.
 # .env.example is documentation and must stay tracked.
 .env*
